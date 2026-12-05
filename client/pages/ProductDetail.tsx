@@ -113,12 +113,13 @@ export default function ProductDetail({ line }: { line: ProductLine }) {
             <h1
               className="animate-fade-up mt-2"
               style={{
-                fontFamily: "Anton, sans-serif",
-                fontSize: "clamp(34px, 6vw, 58px)",
+                fontFamily: product.slug === "badam-thandai" ? "Inter, sans-serif" : "Anton, sans-serif",
+                fontWeight: product.slug === "badam-thandai" ? 700 : undefined,
+                fontSize: product.slug === "badam-thandai" ? "clamp(28px, 4vw, 40px)" : "clamp(34px, 6vw, 58px)",
                 lineHeight: 1.05,
                 textTransform: "uppercase",
                 letterSpacing: "-0.01em",
-                color: "white",
+                color: product.slug === "badam-thandai" ? "#2E1F14" : "white",
               }}
             >
               {product.name}{product.omitSuffix ? "" : ` ${line.suffix}`}

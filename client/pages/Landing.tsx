@@ -171,22 +171,22 @@ export default function Landing({ line = SYRUP_LINE }: { line?: ProductLine }) {
               </p>
             </div>
 
-            <div className="mt-10 flex flex-col gap-12 sm:mt-14 sm:gap-20">
+            <div className="mt-6 flex flex-col gap-12 sm:mt-8 sm:gap-20">
               {orderedLines.map((ln) => (
                 <div key={ln.key}>
-                  <div className="flex flex-wrap items-end justify-between gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="script-accent" style={{ fontSize: 26 }}>{ln.tagline}</p>
+                      {ln.key !== "syrups" && <p className="script-accent" style={{ fontSize: 26 }}>{ln.tagline}</p>}
                       <h3 className="display-font" style={{ fontSize: "clamp(24px, 3vw, 34px)", textTransform: "uppercase" }}>
                         Ideal {ln.label}
                       </h3>
                     </div>
                     <Link
                       to={ln.heroPath}
-                      style={{ fontSize: 11.5, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.18em", color: "#C25E3A", textDecoration: "none" }}
+                      style={{ fontSize: 14, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.18em", color: "#C25E3A", textDecoration: "none" }}
                       className="site-nav-link"
                     >
-                      View the {ln.label.toLowerCase()} shelf →
+                      View All {ln.label} →
                     </Link>
                   </div>
               <ProductGrid lineKey={ln.key} />

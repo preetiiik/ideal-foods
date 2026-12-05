@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 import FitText from "@/components/FitText";
 
 const STEPS = [
-  { icon: ClipboardList, title: "Tell us your need", text: "Quantities, flavours, city — the more detail, the faster we respond.", accent: "#C25E3A" },
+  { icon: ClipboardList, title: "Tell us your requirements", text: "The more details you provide, the faster we can respond.", accent: "#C25E3A" },
   { icon: MessagesSquare, title: "We call you back", text: "Our team reaches out within 1–2 working days to discuss pricing.", accent: "#C2477F" },
   { icon: Truck, title: "Delivery arranged", text: "We ship across the region with reliable transport partners.", accent: "#B97E14" },
   { icon: ShieldCheck, title: "Quality sealed in", text: "Every jar and bottle leaves Belgaum only after our quality checks.", accent: "#2F6B4F" },
@@ -100,7 +100,7 @@ export default function Enquiry() {
                   Prefer to talk?
                 </p>
                 <div className="mt-3 flex flex-col gap-2" style={{ fontSize: 13.5, color: "#2E1F14" }}>
-                  <span className="flex items-center gap-2.5"><Phone size={14} /> 2442621 / 2442686</span>
+                  <span className="flex items-center gap-2.5"><Phone size={14} /> 0831-2442621 / 0831-2442686</span>
                   <a href="tel:+919845908686" className="flex items-center gap-2.5" style={{ color: "inherit", textDecoration: "none" }}>
                     <Phone size={14} style={{ color: "#2F6B4F" }} /> +91-9845908686
                   </a>
@@ -108,7 +108,7 @@ export default function Enquiry() {
                     <Mail size={14} style={{ color: "#2F6B4F" }} /> idealfoods@rediffmail.com
                   </a>
                   <span className="flex items-start gap-2.5">
-                    <MapPin size={14} style={{ marginTop: 3, color: "#2F6B4F", flexShrink: 0 }} /> 671, Khanapur Road, Udyambag, Belgaum- 590 008
+                    <MapPin size={14} style={{ marginTop: 3, color: "#2F6B4F", flexShrink: 0 }} /> 671, Khanapur Road, Udyambag, Belgaum – 590008
                   </span>
                 </div>
               </div>

@@ -54,7 +54,7 @@ function ProductCard({
             borderRadius: 999,
             overflow: "hidden",
             background: `linear-gradient(180deg, ${pastel(p.cardBg ?? p.bg, 0.42)} 0%, ${pastel(p.cardBg ?? p.bg, 0.68)} 100%)`,
-            boxShadow: "0 24px 48px rgba(64,42,30,0.14)",
+            boxShadow: "0 8px 20px rgba(64,42,30,0.08)",
           }}
         >
           {/* gloss sweep travelling across the arch */}
@@ -95,51 +95,17 @@ function ProductCard({
         ) : <SyrupPour product={p} />}
       </div>
 
-      {/* Name — never wraps, so every product name sits on ONE line and
-          every pill button across the row starts at the same height.
-          Long names (NON-FRUIT ORANGE) shrink fluidly instead of breaking. */}
       <p
-        className="mt-4 flex items-center justify-center"
-        style={{
-          fontFamily: "'Fraunces', serif",
-          fontWeight: 700,
-          fontSize: p.name.length > 13 ? "clamp(11.5px, 3.4vw, 14px)" : 16.5,
-          lineHeight: 1.3,
-          letterSpacing: "0.02em",
-          textTransform: "uppercase",
-          whiteSpace: "nowrap",
-          color: "#2E1F14",
-          height: 24,
-        }}
-      >
-        {p.name}
-      </p>
-
-      {/* Pill button in the flavour colour — also single-line so the
-          button row stays perfectly straight across all cards */}
-      <span
-        className="mt-2.5 inline-flex items-center gap-1.5 rounded-full"
-        style={{
-          backgroundColor: p.bg,
-          color: "#FFFFFF",
-          padding: `${p.name} ${suffix}`.length > 18 ? "9px 11px" : "9px 18px",
-          fontSize: `${p.name} ${suffix}`.length > 18 ? 10 : 12,
-          letterSpacing: `${p.name} ${suffix}`.length > 18 ? "0.03em" : "0.06em",
-          whiteSpace: "nowrap",
-          fontWeight: 700,
-          boxShadow: "0 10px 22px rgba(64,42,30,0.16)",
-          transition: "transform 200ms cubic-bezier(0.4,0,0.2,1), filter 200ms",
-        }}
-        onMouseEnter={(e) => {
-          e.currentTarget.style.transform = "translateY(-2px) scale(1.04)";
-          e.currentTarget.style.filter = "brightness(1.05)";
-        }}
-        onMouseLeave={(e) => {
-          e.currentTarget.style.transform = "translateY(0) scale(1)";
-          e.currentTarget.style.filter = "brightness(1)";
-        }}
+        className="mt-1 flex min-h-[3rem] items-center justify-center"
+        style={{ fontFamily: "'Fraunces', serif", fontWeight: 700, fontSize: 15, lineHeight: 1.3, textTransform: "uppercase", color: "#2E1F14" }}
       >
         {p.name}{p.omitSuffix ? "" : ` ${suffix}`}
+      </p>
+      <span
+        className="mt-2 inline-flex min-h-10 min-w-32 items-center justify-center rounded-full px-5 text-xs font-bold uppercase tracking-wider transition-transform group-hover:-translate-y-0.5"
+        style={{ backgroundColor: pastel(p.bg, 0.62), color: "#2E1F14" }}
+      >
+        View details
       </span>
     </Link>
   );
@@ -160,9 +126,9 @@ export default function ProductGrid({ lineKey }: { lineKey: "syrups" | "pickles"
     </div>
   );
   return (
-    <div className="mt-10">
+    <div className="mt-6">
       {premium.length > 0 && (
-        <section className="rounded-3xl border border-[#B98A36]/40 bg-[#FFF8E8]/80 px-4 py-8 sm:px-8" aria-label="Premium syrup collection">
+        <section className="rounded-3xl border border-[#B98A36]/40 bg-[#FFF8E8]/80 px-4 pb-8 pt-12 sm:px-8 sm:pt-14" aria-label="Premium syrup collection">
           <p className="text-center text-xs font-bold uppercase tracking-[0.24em] text-[#8A601C]">Our finest pours</p>
           <h4 className="display-font mt-2 text-center text-3xl text-[#302316]">Premium Collection</h4>
           <p className="mt-3 text-center text-sm text-[#5C4636]">Four special syrups for moments of indulgence.</p>

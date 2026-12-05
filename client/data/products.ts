@@ -51,7 +51,7 @@ export const SYRUP_LINE: ProductLine = {
   items: [
     {
       slug: "orange",
-      name: "Orange",
+      name: "Non-Fruit Orange",
       short: "ORANGE",
       bg: "#F4845F",
       panel: "#F79B7F",
@@ -120,7 +120,7 @@ export const SYRUP_LINE: ProductLine = {
     },
     {
       slug: "elaichi",
-      name: "Elaichi",
+      name: "Synthetic Elaichi",
       short: "ELAICHI",
       bg: "#4FAE3D",
       panel: "#70C25E",
@@ -147,7 +147,7 @@ export const SYRUP_LINE: ProductLine = {
     },
     {
       slug: "pineapple",
-      name: "Pineapple",
+      name: "Non-Fruit Pineapple",
       short: "PINEAPPLE",
       bg: "#C79324",
       panel: "#E5BD64",
@@ -165,7 +165,7 @@ export const SYRUP_LINE: ProductLine = {
     },
     {
       slug: "khus",
-      name: "Khus",
+      name: "Synthetic Khus",
       short: "KHUS",
       bg: "#397D59",
       panel: "#6DA382",
@@ -183,7 +183,7 @@ export const SYRUP_LINE: ProductLine = {
     },
     {
       slug: "raspberry",
-      name: "Raspberry",
+      name: "Synthetic Raspberry",
       short: "RASPBERRY",
       bg: "#B63E67",
       panel: "#D67B97",

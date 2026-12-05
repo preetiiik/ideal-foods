@@ -1,14 +1,14 @@
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { PhoneCall, Smartphone, Mail, MapPin, Clock } from "lucide-react";
 import { SiteFooter } from "@/components/SiteChrome";
 import SiteBackdrop from "@/components/SiteBackdrop";
 import ContactForm from "@/components/ContactForm";
 import FitText from "@/components/FitText";
 
 const INFO = [
-  { icon: Phone, label: "Telephone", value: "2442621 / 2442686", href: undefined, accent: "#C25E3A" },
+  { icon: PhoneCall, label: "Landline", value: "0831-2442621 / 0831-2442686", href: undefined, accent: "#C25E3A" },
   {
-    icon: Phone,
-    label: "Phone",
+    icon: Smartphone,
+    label: "Mobile",
     value: "+91-9845908686",
     href: "tel:+919845908686",
     accent: "#C25E3A",
@@ -23,7 +23,7 @@ const INFO = [
   {
     icon: MapPin,
     label: "Address",
-    value: "Ideal Food Products. 671, Khanapur Road, Udyambag, Belgaum- 590 008",
+    value: "Ideal Food Products, 671, Khanapur Road, Udyambag, Belgaum – 590008",
     href: "https://maps.google.com/?q=671+Khanapur+Road+Udyambag+Belgaum+590008",
     accent: "#2F6B4F",
   },

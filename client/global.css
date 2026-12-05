@@ -337,7 +337,7 @@
   .syrup-bottle {
     transform-origin: 150px 170px;
     transition: transform 750ms cubic-bezier(.22, 1, .36, 1);
-    filter: drop-shadow(0 8px 7px rgba(64,42,30,.2));
+    filter: drop-shadow(0 4px 5px rgba(64,42,30,.12));
   }
   .syrup-cap {
     transition: transform 250ms ease, opacity 200ms ease;
@@ -418,7 +418,8 @@
     transition: border-color 200ms, background-color 200ms, box-shadow 200ms;
   }
   .field-input::placeholder {
-    color: rgba(64, 42, 30, 0.4);
+    color: #705c4e;
+    opacity: 1;
   }
   .field-input:focus {
     border-color: #C25E3A;

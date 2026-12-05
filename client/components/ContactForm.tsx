@@ -127,13 +127,14 @@ export default function ContactForm({ variant }: { variant: "contact" | "enquiry
     <form
       onSubmit={onSubmit}
       noValidate
-      className="rounded-3xl bg-white/85 p-6 sm:p-8"
+      className="self-start rounded-3xl bg-white/85 p-6 sm:p-8"
       style={{ border: "1.5px solid rgba(64,42,30,0.12)", boxShadow: "0 18px 44px rgba(64,42,30,0.10)" }}
     >
+      <p className="mb-4 text-xs" style={{ color: "#5C4636" }}><span aria-hidden="true">*</span> Required fields</p>
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="cf-name" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.16em", color: "#5C4636" }}>
-            Name
+            Name <span aria-hidden="true">*</span>
           </label>
           <input
             id="cf-name"
@@ -148,7 +149,7 @@ export default function ContactForm({ variant }: { variant: "contact" | "enquiry
         </div>
         <div>
           <label htmlFor="cf-email" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.16em", color: "#5C4636" }}>
-            Email
+            Email <span aria-hidden="true">*</span>
           </label>
           <input
             id="cf-email"
@@ -176,7 +177,7 @@ export default function ContactForm({ variant }: { variant: "contact" | "enquiry
               inputMode="numeric"
               value={form.phone}
               onChange={set("phone")}
-              placeholder="9845908686"
+              placeholder="Enter your mobile number"
               maxLength={LIMITS.phone}
               className="field-input mt-2"
             />
@@ -199,7 +200,7 @@ export default function ContactForm({ variant }: { variant: "contact" | "enquiry
 
       <div className="mt-4">
         <label htmlFor="cf-message" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.16em", color: "#5C4636" }}>
-          Message
+          Message <span aria-hidden="true">*</span>
         </label>
         <textarea
           id="cf-message"
@@ -207,7 +208,7 @@ export default function ContactForm({ variant }: { variant: "contact" | "enquiry
           rows={variant === "enquiry" ? 5 : 4}
           value={form.message}
           onChange={set("message")}
-          placeholder={variant === "enquiry" ? "Tell us quantities, city and timeline…" : "How can we help?"}
+          placeholder={variant === "enquiry" ? "Tell us your required quantities, city and delivery timeline." : "How can we help?"}
           maxLength={LIMITS.message}
           className="field-input mt-2"
           style={{ resize: "vertical" }}

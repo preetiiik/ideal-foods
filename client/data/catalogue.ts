@@ -22,41 +22,37 @@ export const CATALOGUE = {
     "Explore a selection of our signature offerings :",
   ],
   "Classic Thandai Syrup": [
-    "A timeless masterpiece, our Thandai Syrup unfolds as a graceful symphony of almonds, saffron, fennel seeds, khus-khus, melon seeds, cardamom, and delicate rose petals. Its inviting hue—softly golden with a gentle warmth—hints at the richness within, while each sip reveals layers that are both soothing and indulgent.",
-    "Amidst its mellow sweetness and aromatic depth, there lingers a subtle whisper of pepper... just enough to awaken the palate and bring balance to the blend. Cooling yet vibrant, it offers a restorative experience, whether stirred into chilled milk or woven into desserts and festive creations. Rooted in tradition and celebration, it remains a flavour that comforts, refreshes, and quietly captivates.",
+    "Our Badam Thandai Syrup brings together almonds, saffron, fennel seeds, poppy seeds (khus-khus), melon seeds, cardamom and rose petals. Its mellow sweetness and aromatic depth are balanced by a subtle hint of pepper, just enough to awaken the palate. Enjoy it in chilled milk, desserts and festive creations.",
   ],
   "Pista Syrup": [
-    "A celebration of elegance, our Pista Syrup reveals itself in a rich, inviting shade of green... reminiscent of royal courts and timeless indulgence. Its colour alone evokes a sense of luxury, while its fragrance rises gently, carrying the soft, nutty aroma of pistachios layered with hints of cashew and cardamom.",
-    "On the palate, it is smooth and cooling, unfolding with a quiet richness that feels both refreshing and opulent. There is a certain darbar-like grace to it... refined, composed, and deeply satisfying, where every note is in harmony, never overpowering, always inviting.",
-    "Perfect for milkshakes, ice creams, and fine confections, it brings with it not just flavour, but an experience... cool, fragrant, and unmistakably regal.",
+    "Our Pista Syrup has an inviting shade of green, with the nutty aroma of pistachios and hints of cashew and cardamom. Smooth and cooling, it brings a balanced richness to milkshakes, ice creams and confections. Not just flavour but also an experience: cool, fragrant and unmistakably regal.",
   ],
   "Exotic Badam Kesar Syrup": [
-    "Our Badam Kesar Syrup is a graceful expression of classic Indian richness, where the golden glow of saffron meets the mellow depth of almonds in perfect harmony. Its colour... warm, radiant, and inviting, mirrors the richness within, while its aroma carries a quiet promise of indulgence. Each sip unfolds gently, the softness of almonds giving way to the lingering, unmistakable note of saffron that stays with you, subtle yet enduring. Rooted in tradition yet refined in its balance, it is a flavour that does not overwhelm, but slowly captivates... leaving behind a delicate warmth that is both comforting and unforgettable.",
+    "Our Exotic Badam Kesar Syrup brings together the golden glow of saffron and the mellow depth of almonds. Its colour is warm, radiant and inviting, while its aroma promises indulgence. Each sip reveals soft almond notes followed by lingering saffron. Rooted in tradition, it does not overwhelm but slowly captivates, leaving a delicate, comforting warmth.",
   ],
   "Almond Syrup": [
-    "Our Almond Syrup is a celebration of purity and quiet richness, perfectly balanced for your palate. It is crafted to bring out the wholesome goodness of almonds in their smoothest, most refined form. Its texture is silken, its flavour gentle yet full, offering a natural sweetness that feels both nourishing and deeply comforting. Every note is carefully preserved, allowing the true character of almonds to shine through with clarity and balance.",
-    "There is a lightness to its finish—clean, refreshing, and effortlessly smooth—leaving the palate cooled and revived rather than weighed down. It awakens the senses with a subtle brightness, making each sip feel crisp, soothing, and quietly uplifting. Whether blended into chilled drinks or enjoyed on its own, it offers a refreshing indulgence that lingers with grace.",
+    "Our Almond Syrup brings out the smooth, delicate flavour of almonds. Its texture is silken, its flavour gentle yet full, with a touch of natural sweetness. Its clean finish leaves the palate cool and refreshed, whether enjoyed on its own or blended into chilled drinks.",
   ],
   "Non-Fruit Commercial Syrup Blends": [
     "Our collection of non-fruit commercial syrup blends is an invitation to rediscover familiar flavours... elevated with finesse, balance, and an irresistible allure. Crafted with precision, each blend offers a distinct personality, delivering consistency with a depth that gently unfolds, sip after sip.",
   ],
   "Orange Syrup": [
-    "Radiant and sunlit, our orange blend bursts with a lively citrus brightness that instantly refreshes. Its sweetness glides effortlessly, lifted by a delicate zest that tingles the palate and leaves behind a clean, uplifting finish.",
+    "Radiant and sunlit, our orange-flavoured blend bursts with a lively citrus brightness that instantly refreshes. Its sweetness glides effortlessly, lifted by a delicate zest that tingles the palate and leaves behind a clean, uplifting finish.",
   ],
   "Pineapple Syrup": [
-    "Lush and golden, Pineapple unfolds with a mellow tropical sweetness, kissed by a soft tang. It feels like a quiet escape... smooth, refreshing, and indulgently light, with a finish that lingers like a warm breeze.",
+    "Lush and golden, our Pineapple Syrup unfolds with a mellow tropical sweetness, kissed by a soft tang. It feels like a quiet escape: smooth, refreshing, and indulgently light, with a finish that lingers like a warm breeze.",
   ],
   "Khus Syrup": [
-    "Cool, verdant, and deeply evocative, Khus is a sensory retreat in itself. Its earthy depth and signature aroma create an immediate sense of calm, offering a refreshment that is not just tasted, but felt... soothing, grounding, and enduring.",
+    "Our Khus Syrup is a sensory retreat in itself. Its earthy depth and signature aroma create an immediate sense of calm, offering a refreshment that is not just tasted but also felt: soothing, grounding, and enduring.",
   ],
   "Elaichi Syrup": [
-    "Refined and aromatic, Elaichi reveals itself with a gentle warmth that is both comforting and captivating. Its spiced elegance lingers gracefully, adding a timeless richness that enhances without ever overwhelming.",
+    "Refined and aromatic, our Elaichi Syrup reveals itself with a gentle warmth that is both comforting and captivating. Its spiced elegance lingers gracefully, adding a timeless richness that enhances other flavours without ever overwhelming them.",
   ],
   "Raspberry Syrup": [
-    "Vibrant and alluring, Raspberry balances a delicate sweetness with a playful tang. Light on the palate yet full of character, it leaves a soft, lingering note that feels fresh, spirited, and quietly indulgent.",
+    "Our Raspberry Syrup balances a delicate sweetness with a playful tang. Light on the palate yet full of character, it leaves a soft, lingering note that feels fresh, spirited, and quietly indulgent.",
   ],
   "Rose Syrup": [
-    "Softly opulent, Rose enchants with its delicate floral fragrance and gentle sweetness. It unfolds like a memory, subtle, soothing, and romantic... leaving behind a lingering elegance that is as graceful as it is unforgettable.",
+    "Softly opulent, our Rose Syrup enchants with its delicate floral fragrance and gentle sweetness. It unfolds like a memory, subtle, soothing, and romantic, leaving behind a lingering elegance that is as graceful as it is unforgettable.",
   ],
   "Moments of Indulgence": [
     "Our syrups are composed not merely to accompany, but to elevate... transforming the ordinary into something quietly exceptional. Each pour is an invitation to explore flavour with intention, where indulgence meets refinement.",

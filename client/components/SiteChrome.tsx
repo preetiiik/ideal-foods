@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Phone, Mail, MapPin, ChevronDown, ChevronRight } from "lucide-react";
+import { Menu, X, PhoneCall, Smartphone, Mail, MapPin, ChevronDown, ChevronRight } from "lucide-react";
 import { PRODUCT_LINES } from "@/data/products";
 
 const NAV_LINKS = [
@@ -440,7 +440,7 @@ export function SiteFooter() {
             "radial-gradient(640px 460px at 78% 92%, rgba(233,161,59,0.20), transparent 70%)",
         }}
       />
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+      <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1fr_0.6fr_1.05fr_1.15fr]">
         {/* Brand + quick links */}
         <div>
           <Link to="/" onClick={() => window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior })} aria-label="IDEAL Food Products — Home" style={{ display: "inline-block", textDecoration: "none" }}>
@@ -512,11 +512,11 @@ export function SiteFooter() {
           <div className="mt-4 flex flex-col gap-3.5" style={{ fontSize: 13, color: "rgba(255,255,255,0.78)", lineHeight: 1.6 }}>
             <span className="flex items-start gap-2.5">
               <MapPin size={15} style={{ marginTop: 3, flexShrink: 0, color: "#F5C86A" }} />
-              Ideal Food Products. 671, Khanapur Road, Udyambag, Belgaum- 590 008
+              Ideal Food Products, 671, Khanapur Road, Udyambag, Belgaum – 590008
             </span>
-            <span className="flex items-center gap-2.5"><Phone size={15} /> 2442621 / 2442686</span>
+            <span className="flex items-center gap-2.5"><PhoneCall size={15} style={{ flexShrink: 0, color: "#F5C86A" }} /> 0831-2442621 / 0831-2442686</span>
             <a href="tel:+919845908686" className="flex items-center gap-2.5" style={{ color: "inherit", textDecoration: "none" }}>
-              <Phone size={15} style={{ flexShrink: 0, color: "#F5C86A" }} />
+              <Smartphone size={15} style={{ flexShrink: 0, color: "#F5C86A" }} />
               +91-9845908686
             </a>
             <a href="mailto:idealfoods@rediffmail.com" className="flex items-center gap-2.5" style={{ color: "inherit", textDecoration: "none" }}>
