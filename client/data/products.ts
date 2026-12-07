@@ -248,7 +248,7 @@ export const PICKLE_LINE: ProductLine = {
       tagline: "A colourful mix with a spicy kick",
       description:
         "A mixed pickle in oil with mango, lime and chillies, adding tang and spice to your favourite meals.",
-      pairs: ["Rice plates", "Parathas", "Khichdi"],
+      pairs: ["Rice dishes", "Parathas", "Khichdi"],
       facts: [{ label: "Type", value: "Pickle in oil" }],
     },
     {
@@ -261,7 +261,7 @@ export const PICKLE_LINE: ProductLine = {
       cardImage: "/mango.png",
       tagline: "Tang cut with fire",
       description:
-        "Raw mango pieces cured in mustard oil with a hand-pounded spice masala. Sharp, fiery and unapologetically homemade — the first taste off every summer thali.",
+        "Raw mango pieces cured in mustard oil with a hand-pounded spice masala. Sharp, fiery and unapologetically homemade — the first taste of every summer thali.",
       pairs: ["Curd rice", "Parathas", "Dal-chawal"],
       facts: [
         { label: "Since", value: "1972" },
@@ -280,8 +280,8 @@ export const PICKLE_LINE: ProductLine = {
       cardImage: "/mixed.png",
       tagline: "Sweet, spiced, spoon-ready",
       description:
-        "Slow-cooked mangoes with warming spices and a gentle sweetness — a chutney that lifts rice plates, wraps and cheese boards alike.",
-      pairs: ["Rice plates", "Wraps & rolls", "Cheese boards"],
+        "Slow-cooked mangoes with warming spices and a gentle sweetness — a chutney that lifts rice dishes, wraps and cheese boards alike.",
+      pairs: ["Rice dishes", "Wraps & rolls", "Cheese boards"],
       facts: [
         { label: "Since", value: "1972" },
         { label: "Net weight", value: "400 g" },

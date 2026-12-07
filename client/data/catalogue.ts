@@ -31,7 +31,7 @@ export const CATALOGUE = {
     "Our Exotic Badam Kesar Syrup brings together the golden glow of saffron and the mellow depth of almonds. Its colour is warm, radiant and inviting, while its aroma promises indulgence. Each sip reveals soft almond notes followed by lingering saffron. Rooted in tradition, it does not overwhelm but slowly captivates, leaving a delicate, comforting warmth.",
   ],
   "Almond Syrup": [
-    "Our Almond Syrup brings out the smooth, delicate flavour of almonds. Its texture is silken, its flavour gentle yet full, with a touch of natural sweetness. Its clean finish leaves the palate cool and refreshed, whether enjoyed on its own or blended into chilled drinks.",
+    "Our Almond Syrup brings out the smooth, delicate flavour of almonds. Its texture is silken, and its flavour is gentle yet full, with a touch of natural sweetness. Its clean finish leaves the palate cool and refreshed, whether enjoyed on its own or blended into chilled drinks.",
   ],
   "Non-Fruit Commercial Syrup Blends": [
     "Our collection of non-fruit commercial syrup blends is an invitation to rediscover familiar flavours... elevated with finesse, balance, and an irresistible allure. Crafted with precision, each blend offers a distinct personality, delivering consistency with a depth that gently unfolds, sip after sip.",
